@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FlowForge — WordPress, Vercel, AI та n8n</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-glow"></div>
+    <div class="noise"></div>
+
+    <header class="header">
+      <div class="logo">FlowForge<span>UA</span></div>
+      <nav>
+        <a href="#services" data-i18n="nav.services">Послуги</a>
+        <a href="#sandbox" data-i18n="nav.sandbox">n8n Sandbox</a>
+        <a href="#contact" data-i18n="nav.contact">Контакт</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button class="lang-btn active" data-lang="uk">UA</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="fr">FR</button>
+        </div>
+        <button class="btn ghost" data-i18n="header.audit">Безкоштовний аудит</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy reveal">
+          <p class="pill" data-i18n="hero.pill">🚀 Full-cycle digital studio</p>
+          <h1 data-i18n="hero.title">
+            Створюємо сайти на <span>WordPress</span> та <span>Vercel</span>, AI-агентів і автоматизації на <span>n8n</span>
+          </h1>
+          <p data-i18n="hero.text">
+            Від ідеї до запуску за 7–14 днів: сучасний сайт, інтеграції CRM/Telegram,
+            AI-консультант і workflow, який ви можете протестувати прямо тут.
+          </p>
+          <div class="hero-cta">
+            <button class="btn" data-i18n="hero.cta1">Отримати дорожню карту</button>
+            <button class="btn ghost" data-i18n="hero.cta2">Дивитися кейси</button>
+          </div>
+          <div class="stats">
+            <div><strong>80+</strong><span data-i18n="stats.projects">запущених проєктів</span></div>
+            <div><strong>4.9/5</strong><span data-i18n="stats.rating">середня оцінка</span></div>
+            <div><strong>24/7</strong><span data-i18n="stats.monitoring">моніторинг інтеграцій</span></div>
+          </div>
+        </div>
+        <div class="hero-card reveal">
+          <h3 data-i18n="stack.title">Smart Launch Stack</h3>
+          <ul>
+            <li data-i18n="stack.item1">⚡ SEO-ready сайт на старті</li>
+            <li data-i18n="stack.item2">🤖 AI-агент для заявок і підтримки</li>
+            <li data-i18n="stack.item3">🔗 Автоматизація лідів через n8n</li>
+          </ul>
+          <div class="pulse-ring"></div>
+        </div>
+      </section>
+
+      <section id="services" class="services reveal">
+        <h2 data-i18n="services.title">Що ми робимо</h2>
+        <div class="grid">
+          <article>
+            <h3 data-i18n="services.wp.title">WordPress + Elementor / Gutenberg</h3>
+            <p data-i18n="services.wp.text">
+              Маркетингові сайти, блоги, каталоги, інтеграція оплат, мультимовність та
+              SEO-структура під масштабування.
+            </p>
+          </article>
+          <article>
+            <h3 data-i18n="services.vercel.title">Vercel + Next.js</h3>
+            <p data-i18n="services.vercel.text">
+              Преміум-лендінги та SaaS-вітрини з високим PageSpeed, сучасною
+              анімацією та хмарним деплоєм у один клік.
+            </p>
+          </article>
+          <article>
+            <h3 data-i18n="services.ai.title">AI агенти під ваш бізнес</h3>
+            <p data-i18n="services.ai.text">
+              AI-консультант у чаті, кваліфікація лідів, генерація контенту, голосові
+              сценарії та персоналізовані відповіді.
+            </p>
+          </article>
+          <article>
+            <h3 data-i18n="services.n8n.title">n8n автоматизація</h3>
+            <p data-i18n="services.n8n.text">
+              Автоворонки, синхронізація CRM, Telegram/Slack-боти, розсилки та
+              автоматичні звіти.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="sandbox" class="sandbox reveal">
+        <div>
+          <h2 data-i18n="sandbox.title">n8n Workflow Sandbox</h2>
+          <p data-i18n="sandbox.text">
+            Додайте ноди, звʼяжіть їх стрілками та експортуйте JSON-чернетку workflow.
+            Це демо-режим пісочниці для швидкого прототипування.
+          </p>
+          <div class="node-buttons">
+            <button class="btn small" data-node="Webhook" data-i18n="sandbox.addWebhook">+ Webhook</button>
+            <button class="btn small" data-node="OpenAI" data-i18n="sandbox.addOpenai">+ OpenAI Agent</button>
+            <button class="btn small" data-node="HTTP" data-i18n="sandbox.addHttp">+ HTTP Request</button>
+            <button class="btn small" data-node="Telegram" data-i18n="sandbox.addTelegram">+ Telegram</button>
+          </div>
+          <div class="sandbox-actions">
+            <button class="btn ghost small" id="connectNodes" data-i18n="sandbox.connect">Зʼєднати останні 2</button>
+            <button class="btn ghost small" id="exportJson" data-i18n="sandbox.export">Експорт JSON</button>
+            <button class="btn ghost small" id="resetFlow" data-i18n="sandbox.reset">Очистити</button>
+          </div>
+        </div>
+        <div class="board-wrap">
+          <canvas id="flowCanvas" width="560" height="320"></canvas>
+          <pre id="jsonOut" data-i18n="sandbox.placeholder">// JSON workflow зʼявиться тут</pre>
+        </div>
+      </section>
+
+      <section class="features reveal">
+        <h2 data-i18n="features.title">Фішки, які клієнти люблять</h2>
+        <div class="feature-list">
+          <div data-i18n="features.item1">🎨 Анімований фон з живими градієнтами</div>
+          <div data-i18n="features.item2">🧪 Мікро-пісочниця workflow прямо на сайті</div>
+          <div data-i18n="features.item3">📈 Dashboard метрик після запуску</div>
+          <div data-i18n="features.item4">🛡️ SLA підтримка та резервні копії</div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <h3 data-i18n="footer.title">Готові розкачати ваш digital-продукт?</h3>
+      <p data-i18n="footer.text">Напишіть у Telegram: @flowforge_ua або залиште заявку — відповімо за 15 хвилин.</p>
+      <button class="btn" data-i18n="footer.cta">Запустити проєкт</button>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
