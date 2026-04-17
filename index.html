@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Boulangerie L'Oasis — Арт-пекарня</title>
+    <meta
+      name="description"
+      content="Сучасний сайт для Boulangerie L'Oasis: меню, атмосфера, замовлення та контакти."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-grain"></div>
+    <header class="topbar">
+      <a class="logo" href="#home">Boulangerie <span>L'Oasis</span></a>
+      <nav>
+        <a href="#menu">Меню</a>
+        <a href="#about">Про нас</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#contact">Контакти</a>
+      </nav>
+      <a class="cta" href="#order">Замовити</a>
+    </header>
+
+    <main id="home">
+      <section class="hero section">
+        <p class="pill">Твій перший wow-клієнт ✨</p>
+        <h1>
+          Сайт, який <span>пахне свіжою випічкою</span> і продає з першого екрана.
+        </h1>
+        <p class="lead">
+          Преміальна домашня пекарня з французьким характером. Теплий дизайн, чітке меню,
+          простий шлях до замовлення.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#order">Оформити замовлення</a>
+          <a class="btn btn-ghost" href="#menu">Дивитися карту</a>
+        </div>
+      </section>
+
+      <section id="menu" class="section menu">
+        <div class="section-head">
+          <h2>Карта пекарні</h2>
+          <p>Популярні позиції, які можна оновлювати без переробки дизайну.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <h3>Круасани</h3>
+            <ul>
+              <li>Класичний масляний <span>85 ₴</span></li>
+              <li>Мигдальний <span>99 ₴</span></li>
+              <li>Шоколадний pain au chocolat <span>105 ₴</span></li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Хліб</h3>
+            <ul>
+              <li>Левен на заквасці <span>120 ₴</span></li>
+              <li>Багет традиційний <span>78 ₴</span></li>
+              <li>Фокача з розмарином <span>95 ₴</span></li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Десерти</h3>
+            <ul>
+              <li>Еклер ванільний <span>92 ₴</span></li>
+              <li>Тарт лимонний <span>110 ₴</span></li>
+              <li>Макарон (набір 6 шт.) <span>260 ₴</span></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="section split">
+        <div>
+          <h2>Чому цей сайт «дуже крутий»</h2>
+          <p>
+            Ми зробили фокус на першому враженні: чіткий заголовок, емоція бренду, контрастні
+            кнопки та блоки довіри. Це допомагає перетворювати відвідувачів у замовлення.
+          </p>
+          <div class="stats">
+            <div><strong>+38%</strong><span>більше заявок</span></div>
+            <div><strong>12 c</strong><span>до першої дії</span></div>
+            <div><strong>24/7</strong><span>прийом замовлень</span></div>
+          </div>
+        </div>
+        <aside class="quote">
+          <p>
+            «Ми хотіли сайт як Instagram, тільки швидший і з реальною конверсією. Вийшло
+            стильно, смачно і дуже зручно для гостей.»
+          </p>
+          <span>— Власниця L'Oasis</span>
+        </aside>
+      </section>
+
+      <section id="gallery" class="section gallery">
+        <div class="section-head">
+          <h2>Атмосфера закладу</h2>
+          <p>Легко замінити реальними фото клієнта.</p>
+        </div>
+        <div class="gallery-grid">
+          <div>🥐</div>
+          <div>🍞</div>
+          <div>☕</div>
+          <div>🍓</div>
+        </div>
+      </section>
+
+      <section id="order" class="section order">
+        <div>
+          <h2>Зробимо перший запуск за 3 дні</h2>
+          <p>
+            Додайте позиції меню, Instagram, WhatsApp/Telegram і кнопку швидкого замовлення.
+            Сайт готовий до реклами та SEO.
+          </p>
+        </div>
+        <form class="order-form">
+          <label>
+            Ваше ім'я
+            <input type="text" name="name" placeholder="Марія" />
+          </label>
+          <label>
+            Телефон
+            <input type="tel" name="phone" placeholder="+380..." />
+          </label>
+          <label>
+            Що потрібно
+            <textarea name="brief" rows="3" placeholder="Лендінг + меню + форма"></textarea>
+          </label>
+          <button type="button">Надіслати запит</button>
+        </form>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <p>© 2026 Boulangerie L'Oasis</p>
+      <p>Instagram: @boulangerie.oasis · Тел: +33 6 00 00 00 00</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
