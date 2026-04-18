@@ -1,274 +1,98 @@
-const translations = {
-  uk: {
-    'nav.services': 'Послуги',
-    'nav.sandbox': 'n8n Sandbox',
-    'nav.contact': 'Контакт',
-    'header.audit': 'Безкоштовний аудит',
-    'hero.pill': '🚀 Full-cycle digital studio',
-    'hero.title': 'Створюємо сайти на <span>WordPress</span> та <span>Vercel</span>, AI-агентів і автоматизації на <span>n8n</span>',
-    'hero.text': 'Від ідеї до запуску за 7–14 днів: сучасний сайт, інтеграції CRM/Telegram, AI-консультант і workflow, який ви можете протестувати прямо тут.',
-    'hero.cta1': 'Отримати дорожню карту',
-    'hero.cta2': 'Дивитися кейси',
-    'stats.projects': 'запущених проєктів',
-    'stats.rating': 'середня оцінка',
-    'stats.monitoring': 'моніторинг інтеграцій',
-    'stack.title': 'Smart Launch Stack',
-    'stack.item1': '⚡ SEO-ready сайт на старті',
-    'stack.item2': '🤖 AI-агент для заявок і підтримки',
-    'stack.item3': '🔗 Автоматизація лідів через n8n',
-    'services.title': 'Що ми робимо',
-    'services.wp.title': 'WordPress + Elementor / Gutenberg',
-    'services.wp.text': 'Маркетингові сайти, блоги, каталоги, інтеграція оплат, мультимовність та SEO-структура під масштабування.',
-    'services.vercel.title': 'Vercel + Next.js',
-    'services.vercel.text': 'Преміум-лендінги та SaaS-вітрини з високим PageSpeed, сучасною анімацією та хмарним деплоєм у один клік.',
-    'services.ai.title': 'AI агенти під ваш бізнес',
-    'services.ai.text': 'AI-консультант у чаті, кваліфікація лідів, генерація контенту, голосові сценарії та персоналізовані відповіді.',
-    'services.n8n.title': 'n8n автоматизація',
-    'services.n8n.text': 'Автоворонки, синхронізація CRM, Telegram/Slack-боти, розсилки та автоматичні звіти.',
-    'sandbox.title': 'n8n Workflow Sandbox',
-    'sandbox.text': 'Додайте ноди, звʼяжіть їх стрілками та експортуйте JSON-чернетку workflow. Це демо-режим пісочниці для швидкого прототипування.',
-    'sandbox.addWebhook': '+ Webhook',
-    'sandbox.addOpenai': '+ OpenAI Agent',
-    'sandbox.addHttp': '+ HTTP Request',
-    'sandbox.addTelegram': '+ Telegram',
-    'sandbox.connect': 'Зʼєднати останні 2',
-    'sandbox.export': 'Експорт JSON',
-    'sandbox.reset': 'Очистити',
-    'sandbox.placeholder': '// JSON workflow зʼявиться тут',
-    'features.title': 'Фішки, які клієнти люблять',
-    'features.item1': '🎨 Анімований фон з живими градієнтами',
-    'features.item2': '🧪 Мікро-пісочниця workflow прямо на сайті',
-    'features.item3': '📈 Dashboard метрик після запуску',
-    'features.item4': '🛡️ SLA підтримка та резервні копії',
-    'footer.title': 'Готові розкачати ваш digital-продукт?',
-    'footer.text': 'Напишіть у Telegram: @flowforge_ua або залиште заявку — відповімо за 15 хвилин.',
-    'footer.cta': 'Запустити проєкт'
+const t = {
+  fr: {
+    navMenu: 'Menu', navAbout: 'À propos', navContact: 'Contact',
+    heroPill: 'Artisan bakery in Montreux',
+    heroTitle: 'Pain frais, viennoiseries et cuisine maison chaque jour.',
+    heroText: 'Une boulangerie locale à Montreux avec menu du jour, pizzas, desserts et service rapide à emporter.',
+    ctaMenu: 'Voir le menu', ctaOrder: 'Commander',
+    statOpen: 'Ouvert tous les jours', statLocal: 'Produits locaux', statTaste: 'Goût artisanal',
+    cardTitle: 'Spécialités', card1: '🥐 Croissants pur beurre', card2: '🍕 Pizza artisanale', card3: '🥪 Sandwichs frais', card4: '🍰 Desserts maison',
+    menuTitle: 'Notre carte', menuSandTitle: 'Sandwichs', menuSandText: 'Poulet, thon, kebab, mixte, omelette, végétarien.',
+    menuPizzaTitle: 'Pizzas', menuPizzaText: 'Margarita, 4 fromages, salami, funghi, kebab, thon.',
+    menuSweetTitle: 'Desserts', menuSweetText: 'Croissant, pain au chocolat, donut, gâteaux maison.',
+    menuDrinkTitle: 'Boissons', menuDrinkText: 'Café, thé, cappuccino, eau, boissons froides.',
+    aboutTitle: 'Pourquoi Oasis', aboutText: 'Nous préparons chaque matin des produits frais avec des ingrédients de qualité. Idéal pour petit-déjeuner, déjeuner rapide ou pause gourmande à Montreux.',
+    contactTitle: 'Contact & commande', contactAddressLabel: 'Adresse:', contactHoursLabel: 'Horaires:', contactPhoneLabel: 'Téléphone:',
+    footer: 'Boulangerie Oasis — Montreux'
   },
   en: {
-    'nav.services': 'Services',
-    'nav.sandbox': 'n8n Sandbox',
-    'nav.contact': 'Contact',
-    'header.audit': 'Free audit',
-    'hero.pill': '🚀 Full-cycle digital studio',
-    'hero.title': 'We build websites with <span>WordPress</span> and <span>Vercel</span>, AI agents, and <span>n8n</span> automation',
-    'hero.text': 'From idea to launch in 7–14 days: a modern website, CRM/Telegram integrations, an AI assistant, and a workflow you can test right here.',
-    'hero.cta1': 'Get roadmap',
-    'hero.cta2': 'View cases',
-    'stats.projects': 'launched projects',
-    'stats.rating': 'average rating',
-    'stats.monitoring': 'integration monitoring',
-    'stack.title': 'Smart Launch Stack',
-    'stack.item1': '⚡ SEO-ready website from day one',
-    'stack.item2': '🤖 AI agent for leads and support',
-    'stack.item3': '🔗 Lead automation with n8n',
-    'services.title': 'What we do',
-    'services.wp.title': 'WordPress + Elementor / Gutenberg',
-    'services.wp.text': 'Marketing websites, blogs, catalogs, payment integrations, multilingual setup, and scalable SEO architecture.',
-    'services.vercel.title': 'Vercel + Next.js',
-    'services.vercel.text': 'Premium landing pages and SaaS showcases with high PageSpeed, modern animation, and one-click cloud deployment.',
-    'services.ai.title': 'AI agents for your business',
-    'services.ai.text': 'AI chat consultant, lead qualification, content generation, voice scenarios, and personalized responses.',
-    'services.n8n.title': 'n8n automation',
-    'services.n8n.text': 'Automated funnels, CRM sync, Telegram/Slack bots, campaigns, and automatic reports.',
-    'sandbox.title': 'n8n Workflow Sandbox',
-    'sandbox.text': 'Add nodes, connect them with arrows, and export a JSON workflow draft. This is a demo sandbox for quick prototyping.',
-    'sandbox.addWebhook': '+ Webhook',
-    'sandbox.addOpenai': '+ OpenAI Agent',
-    'sandbox.addHttp': '+ HTTP Request',
-    'sandbox.addTelegram': '+ Telegram',
-    'sandbox.connect': 'Connect last 2',
-    'sandbox.export': 'Export JSON',
-    'sandbox.reset': 'Reset',
-    'sandbox.placeholder': '// Workflow JSON will appear here',
-    'features.title': 'Features clients love',
-    'features.item1': '🎨 Animated background with live gradients',
-    'features.item2': '🧪 Micro workflow sandbox directly on site',
-    'features.item3': '📈 Post-launch metrics dashboard',
-    'features.item4': '🛡️ SLA support and backups',
-    'footer.title': 'Ready to boost your digital product?',
-    'footer.text': 'Message us on Telegram: @flowforge_ua or leave a request — we reply in 15 minutes.',
-    'footer.cta': 'Start project'
+    navMenu: 'Menu', navAbout: 'About', navContact: 'Contact',
+    heroPill: 'Artisan bakery in Montreux',
+    heroTitle: 'Fresh bread, pastries, and homemade food every day.',
+    heroText: 'A local bakery in Montreux with daily menu, pizzas, desserts, and quick takeaway service.',
+    ctaMenu: 'View menu', ctaOrder: 'Order now',
+    statOpen: 'Open every day', statLocal: 'Local ingredients', statTaste: 'Artisan taste',
+    cardTitle: 'Specialties', card1: '🥐 Butter croissants', card2: '🍕 Artisan pizza', card3: '🥪 Fresh sandwiches', card4: '🍰 Homemade desserts',
+    menuTitle: 'Our menu', menuSandTitle: 'Sandwiches', menuSandText: 'Chicken, tuna, kebab, mixed, omelette, vegetarian.',
+    menuPizzaTitle: 'Pizzas', menuPizzaText: 'Margarita, 4 cheeses, salami, funghi, kebab, tuna.',
+    menuSweetTitle: 'Desserts', menuSweetText: 'Croissant, pain au chocolat, donut, homemade cakes.',
+    menuDrinkTitle: 'Drinks', menuDrinkText: 'Coffee, tea, cappuccino, water, cold drinks.',
+    aboutTitle: 'Why Oasis', aboutText: 'Every morning we prepare fresh products with quality ingredients. Perfect for breakfast, quick lunch, or a sweet break in Montreux.',
+    contactTitle: 'Contact & order', contactAddressLabel: 'Address:', contactHoursLabel: 'Opening hours:', contactPhoneLabel: 'Phone:',
+    footer: 'Boulangerie Oasis — Montreux'
   },
-  fr: {
-    'nav.services': 'Services',
-    'nav.sandbox': 'Sandbox n8n',
-    'nav.contact': 'Contact',
-    'header.audit': 'Audit gratuit',
-    'hero.pill': '🚀 Studio digital full-cycle',
-    'hero.title': 'Nous créons des sites sur <span>WordPress</span> et <span>Vercel</span>, des agents IA et des automatisations <span>n8n</span>',
-    'hero.text': 'De l’idée au lancement en 7–14 jours : site moderne, intégrations CRM/Telegram, assistant IA et workflow testable directement ici.',
-    'hero.cta1': 'Obtenir la roadmap',
-    'hero.cta2': 'Voir les cas',
-    'stats.projects': 'projets lancés',
-    'stats.rating': 'note moyenne',
-    'stats.monitoring': 'monitoring des intégrations',
-    'stack.title': 'Smart Launch Stack',
-    'stack.item1': '⚡ Site SEO-ready dès le départ',
-    'stack.item2': '🤖 Agent IA pour leads et support',
-    'stack.item3': '🔗 Automatisation des leads via n8n',
-    'services.title': 'Ce que nous faisons',
-    'services.wp.title': 'WordPress + Elementor / Gutenberg',
-    'services.wp.text': 'Sites marketing, blogs, catalogues, paiements, multilingue et structure SEO prête à scaler.',
-    'services.vercel.title': 'Vercel + Next.js',
-    'services.vercel.text': 'Landing pages premium et vitrines SaaS avec PageSpeed élevé, animations modernes et déploiement cloud en un clic.',
-    'services.ai.title': 'Agents IA pour votre business',
-    'services.ai.text': 'Conseiller IA en chat, qualification de leads, génération de contenu, scénarios vocaux et réponses personnalisées.',
-    'services.n8n.title': 'Automatisation n8n',
-    'services.n8n.text': 'Funnels automatiques, synchronisation CRM, bots Telegram/Slack, campagnes et rapports automatiques.',
-    'sandbox.title': 'Sandbox Workflow n8n',
-    'sandbox.text': 'Ajoutez des nœuds, reliez-les avec des flèches et exportez un brouillon JSON du workflow. Mode démo pour prototyper vite.',
-    'sandbox.addWebhook': '+ Webhook',
-    'sandbox.addOpenai': '+ Agent OpenAI',
-    'sandbox.addHttp': '+ Requête HTTP',
-    'sandbox.addTelegram': '+ Telegram',
-    'sandbox.connect': 'Relier les 2 derniers',
-    'sandbox.export': 'Exporter JSON',
-    'sandbox.reset': 'Réinitialiser',
-    'sandbox.placeholder': '// Le JSON du workflow apparaîtra ici',
-    'features.title': 'Fonctionnalités appréciées',
-    'features.item1': '🎨 Fond animé avec dégradés vivants',
-    'features.item2': '🧪 Mini-sandbox workflow directement sur le site',
-    'features.item3': '📈 Dashboard de métriques après lancement',
-    'features.item4': '🛡️ Support SLA et sauvegardes',
-    'footer.title': 'Prêt à booster votre produit digital ?',
-    'footer.text': 'Écrivez-nous sur Telegram : @flowforge_ua ou laissez une demande — réponse en 15 minutes.',
-    'footer.cta': 'Lancer le projet'
+  it: {
+    navMenu: 'Menu', navAbout: 'Chi siamo', navContact: 'Contatti',
+    heroPill: 'Panetteria artigianale a Montreux',
+    heroTitle: 'Pane fresco, dolci e cucina fatta in casa ogni giorno.',
+    heroText: 'Una panetteria locale a Montreux con menu del giorno, pizze, dessert e servizio takeaway rapido.',
+    ctaMenu: 'Vedi menu', ctaOrder: 'Ordina ora',
+    statOpen: 'Aperto tutti i giorni', statLocal: 'Ingredienti locali', statTaste: 'Gusto artigianale',
+    cardTitle: 'Specialità', card1: '🥐 Croissant al burro', card2: '🍕 Pizza artigianale', card3: '🥪 Panini freschi', card4: '🍰 Dessert fatti in casa',
+    menuTitle: 'Il nostro menu', menuSandTitle: 'Panini', menuSandText: 'Pollo, tonno, kebab, misto, omelette, vegetariano.',
+    menuPizzaTitle: 'Pizze', menuPizzaText: 'Margarita, 4 formaggi, salame, funghi, kebab, tonno.',
+    menuSweetTitle: 'Dessert', menuSweetText: 'Croissant, pain au chocolat, donut, torte fatte in casa.',
+    menuDrinkTitle: 'Bevande', menuDrinkText: 'Caffè, tè, cappuccino, acqua, bevande fredde.',
+    aboutTitle: 'Perché Oasis', aboutText: 'Ogni mattina prepariamo prodotti freschi con ingredienti di qualità. Ideale per colazione, pranzo veloce o pausa golosa a Montreux.',
+    contactTitle: 'Contatti e ordini', contactAddressLabel: 'Indirizzo:', contactHoursLabel: 'Orari:', contactPhoneLabel: 'Telefono:',
+    footer: 'Boulangerie Oasis — Montreux'
+  },
+  de: {
+    navMenu: 'Menü', navAbout: 'Über uns', navContact: 'Kontakt',
+    heroPill: 'Handwerksbäckerei in Montreux',
+    heroTitle: 'Jeden Tag frisches Brot, Gebäck und hausgemachte Küche.',
+    heroText: 'Eine lokale Bäckerei in Montreux mit Tagesmenü, Pizza, Desserts und schnellem Take-away-Service.',
+    ctaMenu: 'Menü ansehen', ctaOrder: 'Jetzt bestellen',
+    statOpen: 'Jeden Tag geöffnet', statLocal: 'Lokale Zutaten', statTaste: 'Handwerksgeschmack',
+    cardTitle: 'Spezialitäten', card1: '🥐 Butter-Croissants', card2: '🍕 Handwerkspizza', card3: '🥪 Frische Sandwiches', card4: '🍰 Hausgemachte Desserts',
+    menuTitle: 'Unsere Karte', menuSandTitle: 'Sandwiches', menuSandText: 'Huhn, Thunfisch, Kebab, Mix, Omelett, vegetarisch.',
+    menuPizzaTitle: 'Pizzen', menuPizzaText: 'Margarita, 4 Käse, Salami, Funghi, Kebab, Thunfisch.',
+    menuSweetTitle: 'Desserts', menuSweetText: 'Croissant, Pain au chocolat, Donut, hausgemachte Kuchen.',
+    menuDrinkTitle: 'Getränke', menuDrinkText: 'Kaffee, Tee, Cappuccino, Wasser, Kaltgetränke.',
+    aboutTitle: 'Warum Oasis', aboutText: 'Jeden Morgen bereiten wir frische Produkte mit hochwertigen Zutaten zu. Perfekt für Frühstück, schnelles Mittagessen oder süße Pause in Montreux.',
+    contactTitle: 'Kontakt & Bestellung', contactAddressLabel: 'Adresse:', contactHoursLabel: 'Öffnungszeiten:', contactPhoneLabel: 'Telefon:',
+    footer: 'Boulangerie Oasis — Montreux'
+  },
+  uk: {
+    navMenu: 'Меню', navAbout: 'Про нас', navContact: 'Контакт',
+    heroPill: 'Реміснича пекарня у Монтре',
+    heroTitle: 'Свіжий хліб, випічка та домашня кухня щодня.',
+    heroText: 'Локальна пекарня в Монтре з меню дня, піцою, десертами та швидким обслуговуванням на виніс.',
+    ctaMenu: 'Дивитися меню', ctaOrder: 'Замовити',
+    statOpen: 'Працюємо щодня', statLocal: 'Локальні продукти', statTaste: 'Ремісничий смак',
+    cardTitle: 'Спеціалітети', card1: '🥐 Круасани на вершковому маслі', card2: '🍕 Реміснича піца', card3: '🥪 Свіжі сендвічі', card4: '🍰 Домашні десерти',
+    menuTitle: 'Наше меню', menuSandTitle: 'Сендвічі', menuSandText: 'Курка, тунець, кебаб, мікс, омлет, вегетаріанський.',
+    menuPizzaTitle: 'Піци', menuPizzaText: 'Маргарита, 4 сири, салямі, фунгі, кебаб, тунець.',
+    menuSweetTitle: 'Десерти', menuSweetText: 'Круасан, pain au chocolat, донат, домашні торти.',
+    menuDrinkTitle: 'Напої', menuDrinkText: 'Кава, чай, капучино, вода, холодні напої.',
+    aboutTitle: 'Чому Oasis', aboutText: 'Щоранку готуємо свіжу продукцію з якісних інгредієнтів. Ідеально для сніданку, швидкого обіду чи солодкої паузи у Монтре.',
+    contactTitle: 'Контакт і замовлення', contactAddressLabel: 'Адреса:', contactHoursLabel: 'Години роботи:', contactPhoneLabel: 'Телефон:',
+    footer: 'Boulangerie Oasis — Montreux'
   }
 };
 
-const jsonOut = document.getElementById('jsonOut');
-let currentLang = 'uk';
-
-function applyLanguage(lang) {
-  currentLang = translations[lang] ? lang : 'uk';
-  document.documentElement.lang = currentLang;
-
+function setLang(lang) {
+  const d = t[lang] || t.fr;
+  document.documentElement.lang = lang;
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const key = el.dataset.i18n;
-    const val = translations[currentLang][key] || translations.uk[key] || '';
-    if (key === 'hero.title') {
-      el.innerHTML = val;
-    } else {
-      el.textContent = val;
-    }
+    el.textContent = d[key] ?? t.fr[key] ?? '';
   });
-
-  document.querySelectorAll('.lang-btn').forEach(btn => {
-    btn.classList.toggle('active', btn.dataset.lang === currentLang);
-  });
-
-  if (!jsonOut.textContent.trim().startsWith('{')) {
-    jsonOut.textContent = translations[currentLang]['sandbox.placeholder'];
-  }
+  document.querySelectorAll('.lang').forEach(btn => btn.classList.toggle('active', btn.dataset.lang === lang));
 }
 
-document.querySelectorAll('.lang-btn').forEach(btn => {
-  btn.addEventListener('click', () => applyLanguage(btn.dataset.lang));
+document.querySelectorAll('.lang').forEach(btn => {
+  btn.addEventListener('click', () => setLang(btn.dataset.lang));
 });
 
-const reveals = document.querySelectorAll('.reveal');
-const observer = new IntersectionObserver(
-  entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) entry.target.classList.add('show');
-    });
-  },
-  { threshold: 0.14 }
-);
-reveals.forEach(el => observer.observe(el));
-
-const canvas = document.getElementById('flowCanvas');
-const ctx = canvas.getContext('2d');
-const out = document.getElementById('jsonOut');
-const addButtons = document.querySelectorAll('[data-node]');
-const connectBtn = document.getElementById('connectNodes');
-const exportBtn = document.getElementById('exportJson');
-const resetBtn = document.getElementById('resetFlow');
-
-const state = {
-  nodes: [],
-  edges: []
-};
-
-function randomPos(seed) {
-  const gap = 84;
-  return {
-    x: 70 + ((seed * gap) % (canvas.width - 140)),
-    y: 60 + ((seed * 47) % (canvas.height - 120))
-  };
-}
-
-function draw() {
-  ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-  state.edges.forEach(edge => {
-    const from = state.nodes.find(n => n.id === edge.from);
-    const to = state.nodes.find(n => n.id === edge.to);
-    if (!from || !to) return;
-
-    ctx.strokeStyle = '#7c8bff';
-    ctx.lineWidth = 2;
-    ctx.beginPath();
-    ctx.moveTo(from.x + 45, from.y + 20);
-    ctx.lineTo(to.x - 10, to.y + 20);
-    ctx.stroke();
-  });
-
-  state.nodes.forEach(node => {
-    ctx.fillStyle = '#151b30';
-    ctx.strokeStyle = '#4de1c1';
-    ctx.lineWidth = 1.3;
-    ctx.beginPath();
-    ctx.roundRect(node.x - 10, node.y, 110, 42, 10);
-    ctx.fill();
-    ctx.stroke();
-
-    ctx.fillStyle = '#dff9f3';
-    ctx.font = '13px Manrope';
-    ctx.fillText(node.type, node.x, node.y + 25);
-  });
-}
-
-addButtons.forEach(btn => {
-  btn.addEventListener('click', () => {
-    const id = `node_${state.nodes.length + 1}`;
-    const pos = randomPos(state.nodes.length + 1);
-    state.nodes.push({ id, type: btn.dataset.node, ...pos });
-    draw();
-  });
-});
-
-connectBtn.addEventListener('click', () => {
-  if (state.nodes.length < 2) return;
-  const a = state.nodes[state.nodes.length - 2];
-  const b = state.nodes[state.nodes.length - 1];
-  state.edges.push({ from: a.id, to: b.id });
-  draw();
-});
-
-exportBtn.addEventListener('click', () => {
-  const flow = {
-    name: 'FlowForge demo workflow',
-    nodes: state.nodes.map((n, i) => ({
-      id: n.id,
-      name: n.type,
-      type: `n8n-nodes-base.${n.type.toLowerCase().replace(/\s/g, '')}`,
-      position: [n.x, n.y],
-      parameters: {},
-      order: i + 1
-    })),
-    connections: state.edges
-  };
-
-  out.textContent = JSON.stringify(flow, null, 2);
-});
-
-resetBtn.addEventListener('click', () => {
-  state.nodes = [];
-  state.edges = [];
-  out.textContent = translations[currentLang]['sandbox.placeholder'];
-  draw();
-});
-
-applyLanguage('uk');
-draw();
+setLang('fr');
