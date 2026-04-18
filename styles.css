@@ -39,6 +39,7 @@ body {
   backdrop-filter: blur(12px);
   background: rgba(18, 15, 13, 0.65);
   border-bottom: 1px solid var(--line);
+  gap: 1rem;
 }
 
 .logo {
@@ -46,6 +47,7 @@ body {
   text-decoration: none;
   font-family: 'Playfair Display', serif;
   font-size: 1.2rem;
+  white-space: nowrap;
 }
 
 .logo span {
@@ -64,10 +66,34 @@ nav a,
   font-weight: 600;
 }
 
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.lang-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.lang-switcher select {
+  border: 1px solid var(--line);
+  background: #241f1b;
+  color: var(--text);
+  border-radius: 999px;
+  padding: 0.35rem 0.6rem;
+  font: inherit;
+}
+
 .cta {
   border: 1px solid var(--line);
   padding: 0.5rem 0.9rem;
   border-radius: 999px;
+  white-space: nowrap;
 }
 
 .section {
@@ -177,6 +203,11 @@ h1 span {
   display: flex;
   justify-content: space-between;
   color: var(--muted);
+  gap: 1rem;
+}
+
+.card li strong {
+  color: var(--text);
 }
 
 .split {
@@ -271,6 +302,15 @@ footer {
 @media (max-width: 900px) {
   nav {
     display: none;
+  }
+
+  .topbar {
+    flex-wrap: wrap;
+  }
+
+  .topbar-right {
+    width: 100%;
+    justify-content: space-between;
   }
 
   .split,
