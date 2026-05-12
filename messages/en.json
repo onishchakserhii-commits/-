@@ -1,0 +1,35 @@
+{
+  "Index": {
+    "title": "Pilot Ai Studio",
+    "description": "AI Systems for Local Businesses",
+    "hero": {
+      "title": "AI Websites That Work Like Employees",
+      "subtitle": "Fast AI websites, automations and digital systems for local business.",
+      "cta_audit": "Free AI Audit",
+      "cta_start": "Start Project"
+    },
+    "services": {
+      "title": "What We Do",
+      "subtitle": "Comprehensive AI solutions for the modern business.",
+      "items": {
+        "websites": { "title": "AI Websites", "desc": "Premium fast websites with built-in AI capabilities." },
+        "automation": { "title": "AI Automation", "desc": "Efficiency-driven n8n workflows for your daily tasks." },
+        "agents": { "title": "AI Agents", "desc": "Autonomous assistants that handle bookings and queries." },
+        "leads": { "title": "Lead Systems", "desc": "Advanced systems for lead capture and qualification." },
+        "whatsapp": { "title": "WhatsApp Automation", "desc": "Intelligent responses and marketing funnels." },
+        "analytics": { "title": "Analytics", "desc": "Google Analytics & Conversion tracking integration." }
+      }
+    }
+  },
+  "Common": {
+    "whatsapp": "WhatsApp Us",
+    "book": "Book Consultation",
+    "nav": {
+      "services": "Services",
+      "process": "Process",
+      "cases": "Cases",
+      "faq": "FAQ",
+      "contact": "Contact"
+    }
+  }
+}

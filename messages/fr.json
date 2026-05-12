@@ -1,0 +1,16 @@
+{
+  "Index": {
+    "title": "Pilot Ai Studio",
+    "description": "Systèmes IA pour entreprises locales",
+    "hero": {
+      "title": "Des sites web IA qui travaillent comme des employés",
+      "subtitle": "Sites web IA rapides, automatisations et systèmes numériques pour les entreprises locales.",
+      "cta_audit": "Audit IA gratuit",
+      "cta_start": "Démarrer le projet"
+    }
+  },
+  "Common": {
+    "whatsapp": "Contactez-nous sur WhatsApp",
+    "book": "Réserver une consultation"
+  }
+}
